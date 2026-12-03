@@ -1,9 +1,9 @@
-# File:Market Cross, Devizes 02.jpg
+# File:DOP20 - Bayerische Vermessungsverwaltung 32691 5408.tif
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Market_Cross%2C_Devizes_02.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DOP20_-_Bayerische_Vermessungsverwaltung_32691_5408.tif)
 
-**Artist:** <a href="//commons.wikimedia.org/wiki/User:Rodw" title="User:Rodw">Rodw</a>  
-**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)  
-**Source:** [File:Market Cross, Devizes 02.jpg](https://commons.wikimedia.org/wiki/File:Market_Cross%2C_Devizes_02.jpg)  
+**Artist:** Bayerische Vermessungsverwaltung (Landesamt für Digitalisierung, Breitband und Vermessung)  
+**License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
+**Source:** [File:DOP20 - Bayerische Vermessungsverwaltung 32691 5408.tif](https://commons.wikimedia.org/wiki/File:DOP20_-_Bayerische_Vermessungsverwaltung_32691_5408.tif)  
 **Search keywords:** random Wikimedia Commons
 
