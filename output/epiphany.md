@@ -1,9 +1,9 @@
-# File:Confessions de Michée Chauderon, 1652.png
+# File:North Amherst Library, MA.jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confessions_de_Mich%C3%A9e_Chauderon%2C_1652.png)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:North_Amherst_Library%2C_MA.jpg)
 
-**Artist:** <a href="//commons.wikimedia.org/w/index.php?title=User:Hyruspex&amp;action=edit&amp;redlink=1" class="new" title="User:Hyruspex (page does not exist)">Hyruspex</a>  
-**License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)  
-**Source:** [File:Confessions de Michée Chauderon, 1652.png](https://commons.wikimedia.org/wiki/File:Confessions_de_Mich%C3%A9e_Chauderon%2C_1652.png)  
+**Artist:** <a href="//commons.wikimedia.org/wiki/User:Faolin42" title="User:Faolin42">John Phelan</a>  
+**License:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)  
+**Source:** [File:North Amherst Library, MA.jpg](https://commons.wikimedia.org/wiki/File:North_Amherst_Library%2C_MA.jpg)  
 **Search keywords:** random Wikimedia Commons
 
