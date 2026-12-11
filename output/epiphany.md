@@ -1,9 +1,9 @@
-# File:North Amherst Library, MA.jpg
+# File:Barn, Black Barn Farm - geograph.org.uk - 399964.jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:North_Amherst_Library%2C_MA.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barn%2C_Black_Barn_Farm_-_geograph.org.uk_-_399964.jpg)
 
-**Artist:** <a href="//commons.wikimedia.org/wiki/User:Faolin42" title="User:Faolin42">John Phelan</a>  
-**License:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)  
-**Source:** [File:North Amherst Library, MA.jpg](https://commons.wikimedia.org/wiki/File:North_Amherst_Library%2C_MA.jpg)  
+**Artist:** <a rel="nofollow" class="external text" href="https://www.geograph.org.uk/profile/1833">Simon Carey</a>  
+**License:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)  
+**Source:** [File:Barn, Black Barn Farm - geograph.org.uk - 399964.jpg](https://commons.wikimedia.org/wiki/File:Barn%2C_Black_Barn_Farm_-_geograph.org.uk_-_399964.jpg)  
 **Search keywords:** random Wikimedia Commons
 
