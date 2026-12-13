@@ -1,9 +1,9 @@
-# File:Mister Mandarin (41658759155).jpg
+# File:Gotha, Hauptmarkt 27-004.jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mister_Mandarin_%2841658759155%29.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gotha%2C_Hauptmarkt_27-004.jpg)
 
-**Artist:** <a rel="nofollow" class="external text" href="https://www.flickr.com/people/104249543@N07">Rolf Dietrich Brecher</a> from Germany  
-**License:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)  
-**Source:** [File:Mister Mandarin (41658759155).jpg](https://commons.wikimedia.org/wiki/File:Mister_Mandarin_%2841658759155%29.jpg)  
+**Artist:** <a href="//commons.wikimedia.org/wiki/User:Tilman2007" title="User:Tilman2007">Tilman2007</a>  
+**License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)  
+**Source:** [File:Gotha, Hauptmarkt 27-004.jpg](https://commons.wikimedia.org/wiki/File:Gotha%2C_Hauptmarkt_27-004.jpg)  
 **Search keywords:** random Wikimedia Commons
 
