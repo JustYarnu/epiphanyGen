@@ -1,9 +1,9 @@
-# File:San Bartolomé - Plaza León y Castillo - Ayuntamiento 03 ies.jpg
+# File:Casa Joan Salvans, c. Sant Antoni 30 (III).jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:San_Bartolom%C3%A9_-_Plaza_Le%C3%B3n_y_Castillo_-_Ayuntamiento_03_ies.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casa_Joan_Salvans%2C_c._Sant_Antoni_30_%28III%29.jpg)
 
-**Artist:** Frank Vincentz  
+**Artist:** <a href="//commons.wikimedia.org/wiki/User:Enfo" title="User:Enfo">Enfo</a> (<a href="//commons.wikimedia.org/wiki/User_talk:Enfo" title="User talk:Enfo"><span class="signature-talk">talk</span></a>)  
 **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)  
-**Source:** [File:San Bartolomé - Plaza León y Castillo - Ayuntamiento 03 ies.jpg](https://commons.wikimedia.org/wiki/File:San_Bartolom%C3%A9_-_Plaza_Le%C3%B3n_y_Castillo_-_Ayuntamiento_03_ies.jpg)  
+**Source:** [File:Casa Joan Salvans, c. Sant Antoni 30 (III).jpg](https://commons.wikimedia.org/wiki/File:Casa_Joan_Salvans%2C_c._Sant_Antoni_30_%28III%29.jpg)  
 **Search keywords:** random Wikimedia Commons
 
