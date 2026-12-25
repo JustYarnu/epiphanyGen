@@ -1,9 +1,9 @@
-# File:Käärijä, Eurovision Song Contest 2024 rehearsal 05.jpg
+# File:Templetonia egena Fagg.jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:K%C3%A4%C3%A4rij%C3%A4%2C_Eurovision_Song_Contest_2024_rehearsal_05.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Templetonia_egena_Fagg.jpg)
 
-**Artist:** <a href="//commons.wikimedia.org/wiki/User:Wojciech_P%C4%99dzich" title="User:Wojciech Pędzich">Wojciech Pędzich</a>  
-**License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)  
-**Source:** [File:Käärijä, Eurovision Song Contest 2024 rehearsal 05.jpg](https://commons.wikimedia.org/wiki/File:K%C3%A4%C3%A4rij%C3%A4%2C_Eurovision_Song_Contest_2024_rehearsal_05.jpg)  
+**Artist:** Murray Fagg  
+**License:** [CC BY 3.0 au](https://creativecommons.org/licenses/by/3.0/au/deed.en)  
+**Source:** [File:Templetonia egena Fagg.jpg](https://commons.wikimedia.org/wiki/File:Templetonia_egena_Fagg.jpg)  
 **Search keywords:** random Wikimedia Commons
 
