@@ -1,9 +1,9 @@
-# File:West Somerset , Woodland - geograph.org.uk - 5401492.jpg
+# File:Monasterio de Santa María la Real de Irache (NAVARRA). 99.JPG
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:West_Somerset_%2C_Woodland_-_geograph.org.uk_-_5401492.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Mar%C3%ADa_la_Real_de_Irache_%28NAVARRA%29._99.JPG)
 
-**Artist:** <a rel="nofollow" class="external text" href="https://www.geograph.org.uk/profile/11775">Lewis Clarke</a> <span class="mw-valign-text-top noprint" typeof="mw:File/Frameless"><a href="//commons.wikimedia.org/wiki/File:West_Somerset_,_Woodland_-_geograph.org.uk_-_5401492.jpg#P170" title="Edit this at Structured Data on Commons"><img alt="Edit this at Structured Data on Commons" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" width="10" height="10" class="mw-file-element" data-file-width="20" data-file-height="20"></a></span>  
-**License:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)  
-**Source:** [File:West Somerset , Woodland - geograph.org.uk - 5401492.jpg](https://commons.wikimedia.org/wiki/File:West_Somerset_%2C_Woodland_-_geograph.org.uk_-_5401492.jpg)  
+**Artist:** <a href="//commons.wikimedia.org/w/index.php?title=User:Carlospalacios&amp;action=edit&amp;redlink=1" class="new" title="User:Carlospalacios (page does not exist)">Carlospalacios</a>  
+**License:** [CC BY-SA 3.0 es](https://creativecommons.org/licenses/by-sa/3.0/es/deed.en)  
+**Source:** [File:Monasterio de Santa María la Real de Irache (NAVARRA). 99.JPG](https://commons.wikimedia.org/wiki/File:Monasterio_de_Santa_Mar%C3%ADa_la_Real_de_Irache_%28NAVARRA%29._99.JPG)  
 **Search keywords:** random Wikimedia Commons
 
