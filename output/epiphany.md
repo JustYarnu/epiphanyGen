@@ -1,9 +1,9 @@
-# File:Rekonstrukce kaple sv. Anny I. 36.jpg
+# File:School66.jpg
 
-[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rekonstrukce_kaple_sv._Anny_I._36.jpg)
+[View image on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:School66.jpg)
 
-**Artist:** <a href="//commons.wikimedia.org/wiki/User:Pohled_111" title="User:Pohled 111">Pohled 111</a>  
+**Artist:** <a href="//commons.wikimedia.org/w/index.php?title=User:Andova47&amp;action=edit&amp;redlink=1" class="new" title="User:Andova47 (page does not exist)">Andova47</a>  
 **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)  
-**Source:** [File:Rekonstrukce kaple sv. Anny I. 36.jpg](https://commons.wikimedia.org/wiki/File:Rekonstrukce_kaple_sv._Anny_I._36.jpg)  
+**Source:** [File:School66.jpg](https://commons.wikimedia.org/wiki/File:School66.jpg)  
 **Search keywords:** random Wikimedia Commons
 
